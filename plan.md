@@ -1,0 +1,7 @@
+# Frozen protocol · 2026-12-03
+
+1. Verify and freeze the official Most Recent Data by Field of Study release, preferring 2026-10-15. Preserve the archive and extracted CSV bytes, record provenance and hashes, verify campus identities, check reporting keys and show one original row. Pause for the user's three checks before calculating results.
+2. Compare Economics (4506) and General Psychology (4201), bachelor's degree (CREDLEV 3), using EARN_MDN_5YR. Ivy UNITIDs are 217156, 190150, 190415, 182670, 166027, 186131, 215062, 130794. Public UNITIDs are 145637, 163286, 170976, 174066, 204796, 240444. Use one published numeric school median per campus and subject with equal campus weight. Retain numeric zero and distinguish absent rows, missing cells and suppression. Halt for investigation on duplicate campus-field-credential keys, shared reporting IDs across included campuses or unrecognized values. Require three reporting campuses per group per field. Compute the ordinary median (midpoint for even counts) within each group, then Ivy minus public. The headline is the Economics gap minus the Psychology gap, unavailable if either gap is unavailable. Positive means a larger observed gap in Economics.
+3. Repeat with the within-group intersection of campuses reporting both subjects, applying the same minimum. Report counts, exclusions, source, release and metadata limitations. The comparison is descriptive only and supports no causal, admissions, tuition or personal ROI inference.
+
+The focus was chosen after a feasibility check of subject coverage.

@@ -1,0 +1,99 @@
+{
+  "source": "Most-Recent-Cohorts-Field-of-Study.csv",
+  "release": "2026-10-15",
+  "sha256": "2559922449453b6cc137c65d1a4e84c3202c89617b955b60c34ea6cefb89c6cc",
+  "other_UNITIDs_sharing_field_reporting_ID": {
+    "204796/4201": [
+      "204671",
+      "204680",
+      "204699",
+      "204705"
+    ]
+  },
+  "records": 223587,
+  "columns": 230,
+  "selected_rows": 24,
+  "campuses": {
+    "130794": [
+      "Yale University",
+      "001426",
+      "Private, nonprofit"
+    ],
+    "145637": [
+      "University of Illinois Urbana-Champaign",
+      "001775",
+      "Public"
+    ],
+    "163286": [
+      "University of Maryland-College Park",
+      "002103",
+      "Public"
+    ],
+    "166027": [
+      "Harvard University",
+      "002155",
+      "Private, nonprofit"
+    ],
+    "170976": [
+      "University of Michigan-Ann Arbor",
+      "002325",
+      "Public"
+    ],
+    "174066": [
+      "University of Minnesota-Twin Cities",
+      "003969",
+      "Public"
+    ],
+    "182670": [
+      "Dartmouth College",
+      "002573",
+      "Private, nonprofit"
+    ],
+    "186131": [
+      "Princeton University",
+      "002627",
+      "Private, nonprofit"
+    ],
+    "190150": [
+      "Columbia University in the City of New York",
+      "002707",
+      "Private, nonprofit"
+    ],
+    "190415": [
+      "Cornell University",
+      "002711",
+      "Private, nonprofit"
+    ],
+    "204796": [
+      "Ohio State University-Main Campus",
+      "003090",
+      "Public"
+    ],
+    "215062": [
+      "University of Pennsylvania",
+      "003378",
+      "Private, nonprofit"
+    ],
+    "217156": [
+      "Brown University",
+      "003401",
+      "Private, nonprofit"
+    ],
+    "240444": [
+      "University of Wisconsin-Madison",
+      "003895",
+      "Public"
+    ]
+  },
+  "original_cells": {
+    "A33274": "130794",
+    "B33274": "001426",
+    "C33274": "Yale University",
+    "D33274": "Private, nonprofit",
+    "F33274": "4506",
+    "G33274": "Economics.",
+    "H33274": "3",
+    "I33274": "Bachelor's Degree",
+    "FG33274": "170350"
+  }
+}
