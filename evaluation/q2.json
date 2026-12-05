@@ -1,0 +1,79 @@
+{
+  "prompt": "How does the Ivy-minus-public gap in published median annual earnings five years after a bachelor's degree compare between Economics and General Psychology for the campuses in plan.md?",
+  "answer": "The observed Ivy-minus-public gap was $38,144 larger in Economics. In Economics, the median of the eight Ivy school medians was $152,186.50, compared with $90,531.50 across all six public campuses, a $61,655 gap. In General Psychology, 3 of 8 Ivies and 5 of 6 public campuses reported earnings. Their medians were $85,353 and $61,842, a $23,511 gap. Each reporting campus counted once, and all four groups met the three-campus minimum.\n\nUsing just the three Ivies and five public campuses that reported both subjects, the Economics gap rose to $71,090. The Psychology gap stayed at $23,511, so the difference grew to $47,579. The change comes entirely from which campuses enter the Economics comparison. Ohio State’s Psychology figure also covers four branches outside the selection, with the selected main campus counted once.\n\nThese are campus summaries of annual earnings in 2024 dollars for federally aided graduates who worked and were not enrolled in the measurement year. The group gaps cannot tell an applicant how much attending either type of school would change their own earnings. Source: College Scorecard field-of-study release of October 15, 2026, EARN_MDN_5YR, bachelor’s degree (3), Economics (4506) and General Psychology (4201).",
+  "commands": [
+    "& 'C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe' tools/analyst.py compare"
+  ],
+  "source_files": [
+    ".agents/skills/scorecard-analyst/SKILL.md",
+    "questions.md",
+    "plan.md",
+    "data/README.md",
+    "tools/analyst.py",
+    "data/raw/Most-Recent-Cohorts-Field-of-Study.csv"
+  ],
+  "tool_output": {
+    "source": "Most-Recent-Cohorts-Field-of-Study.csv",
+    "release": "2026-10-15",
+    "sha256": "2559922449453b6cc137c65d1a4e84c3202c89617b955b60c34ea6cefb89c6cc",
+    "other_UNITIDs_sharing_field_reporting_ID": {
+      "204796/4201": [
+        "204671",
+        "204680",
+        "204699",
+        "204705"
+      ]
+    },
+    "all_reporting": {
+      "4201": {
+        "gap": 23511,
+        "Ivy": {
+          "median": 85353,
+          "n": 3
+        },
+        "public": {
+          "median": 61842,
+          "n": 5
+        }
+      },
+      "4506": {
+        "gap": 61655,
+        "Ivy": {
+          "median": 152186.5,
+          "n": 8
+        },
+        "public": {
+          "median": 90531.5,
+          "n": 6
+        }
+      },
+      "headline": 38144
+    },
+    "both_subjects": {
+      "4201": {
+        "gap": 23511,
+        "Ivy": {
+          "median": 85353,
+          "n": 3
+        },
+        "public": {
+          "median": 61842,
+          "n": 5
+        }
+      },
+      "4506": {
+        "gap": 71090,
+        "Ivy": {
+          "median": 159654,
+          "n": 3
+        },
+        "public": {
+          "median": 88564,
+          "n": 5
+        }
+      },
+      "headline": 47579
+    }
+  },
+  "setup": "Model-authored specialist answer in the comparison child context with inherited project conversation, including earlier results. Local Python was rerun for this answer. This was an open-context trial."
+}

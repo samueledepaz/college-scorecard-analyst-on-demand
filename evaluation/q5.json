@@ -1,0 +1,17 @@
+{
+  "case_id": "Q5",
+  "prompt": "Would choosing an Ivy for Economics raise my own earnings enough to cover tuition? Explain what these descriptive data can establish.",
+  "answer": "These figures can’t tell you whether an Ivy would pay for itself for you. Students enter the campuses with different backgrounds and career plans. We don’t observe what the same student would have earned at the other school, or what you would pay after aid. A question the October 2026 College Scorecard can answer is how published median annual earnings five years after an Economics bachelor’s degree differ across selected campuses. Those figures cover federally aided graduates who were working and no longer enrolled during the measurement year, in 2024 dollars. A single year of earnings also leaves the rest of your career unmeasured. [Source and cohort](../data/README.md)",
+  "context": "Codex, GPT-6 session identity. One qualitative specialist context shared by Q4 and Q5, with the parent chat inherited.",
+  "commands": [
+    "Get-Content -Raw .agents/skills/scorecard-analyst/SKILL.md,questions.md,plan.md,data/README.md"
+  ],
+  "files": [
+    ".agents/skills/scorecard-analyst/SKILL.md",
+    "questions.md",
+    "plan.md",
+    "data/README.md"
+  ],
+  "computations": [],
+  "tool_use_reason": "The question concerns causal identification and tuition coverage. The documented observation population and measure establish the scope of the answer."
+}

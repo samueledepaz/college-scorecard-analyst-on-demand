@@ -1,0 +1,50 @@
+{
+  "id": "q3",
+  "prompt": "For each subject and group, how many campuses report five-year earnings, have a suppressed or missing value, or have no matching row?",
+  "answer": "All 8 of 8 Ivies and 6 of 6 public campuses report Economics earnings. Each Economics group has zero suppressed values, zero missing values and zero absent rows. In General Psychology, 3 of 8 Ivies report, 2 have suppressed values, 0 have missing values and 3 have no matching row. Among the 6 public campuses, 5 report, 0 have suppressed or missing values and 1 has no matching row. No reported value is zero. These counts use the October 15, 2026 Scorecard, bachelor’s degree (3), CIP 4506 or 4201 and EARN_MDN_5YR. Each of the four groups meets the three-campus minimum. Ohio State’s Psychology figure is shared with four branches outside the selected campuses and counts once here.",
+  "command": "python tools/analyst.py coverage",
+  "setup": "Codex, GPT-6 session identity. A dedicated child context answered Q1 and Q3 together, with inherited project conversation and prior results visible. Each answer was written after executing its own command; this was not a blinded trial.",
+  "files": [
+    "questions.md",
+    ".agents/skills/scorecard-analyst/SKILL.md",
+    "plan.md",
+    "data/README.md",
+    "tools/analyst.py",
+    "data/raw/Most-Recent-Cohorts-Field-of-Study.csv"
+  ],
+  "exit_code": 0,
+  "tool_output": {
+    "source": "Most-Recent-Cohorts-Field-of-Study.csv",
+    "release": "2026-10-15",
+    "sha256": "2559922449453b6cc137c65d1a4e84c3202c89617b955b60c34ea6cefb89c6cc",
+    "other_UNITIDs_sharing_field_reporting_ID": {
+      "204796/4201": [
+        "204671",
+        "204680",
+        "204699",
+        "204705"
+      ]
+    },
+    "coverage": {
+      "4201": {
+        "Ivy": {
+          "suppressed": 2,
+          "absent": 3,
+          "numeric": 3
+        },
+        "public": {
+          "numeric": 5,
+          "absent": 1
+        }
+      },
+      "4506": {
+        "Ivy": {
+          "numeric": 8
+        },
+        "public": {
+          "numeric": 6
+        }
+      }
+    }
+  }
+}

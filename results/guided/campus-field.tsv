@@ -1,0 +1,29 @@
+group	UNITID	INSTNM	OPEID6	CIPCODE	CREDLEV	status	raw_token	EARN_MDN_5YR	csv_row
+Ivy	217156	Brown University	003401	4506	3	numeric	129347	129347	157008
+Ivy	190150	Columbia University in the City of New York	002707	4506	3	numeric	134286	134286	112541
+Ivy	190415	Cornell University	002711	4506	3	numeric	159654	159654	112867
+Ivy	182670	Dartmouth College	002573	4506	3	numeric	166274	166274	104134
+Ivy	166027	Harvard University	002155	4506	3	numeric	181244	181244	78290
+Ivy	186131	Princeton University	002627	4506	3	numeric	144719	144719	107733
+Ivy	215062	University of Pennsylvania	003378	4506	3	numeric	139805	139805	153129
+Ivy	130794	Yale University	001426	4506	3	numeric	170350	170350	33274
+Ivy	217156	Brown University	003401	4201	3	suppressed	PS		156990
+Ivy	190150	Columbia University in the City of New York	002707	4201	3	absent			
+Ivy	190415	Cornell University	002711	4201	3	numeric	85353	85353	112849
+Ivy	182670	Dartmouth College	002573	4201	3	numeric	93003	93003	104129
+Ivy	166027	Harvard University	002155	4201	3	suppressed	PS		78272
+Ivy	186131	Princeton University	002627	4201	3	absent			
+Ivy	215062	University of Pennsylvania	003378	4201	3	numeric	72376	72376	153098
+Ivy	130794	Yale University	001426	4201	3	absent			
+public	145637	University of Illinois Urbana-Champaign	001775	4506	3	numeric	96767	96767	50595
+public	163286	University of Maryland-College Park	002103	4506	3	numeric	92499	92499	74719
+public	170976	University of Michigan-Ann Arbor	002325	4506	3	numeric	119515	119515	85804
+public	174066	University of Minnesota-Twin Cities	003969	4506	3	numeric	88564	88564	91065
+public	204796	Ohio State University-Main Campus	003090	4506	3	numeric	78128	78128	137673
+public	240444	University of Wisconsin-Madison	003895	4506	3	numeric	86956	86956	193215
+public	145637	University of Illinois Urbana-Champaign	001775	4201	3	numeric	59863	59863	50582
+public	163286	University of Maryland-College Park	002103	4201	3	numeric	67938	67938	74697
+public	170976	University of Michigan-Ann Arbor	002325	4201	3	absent			
+public	174066	University of Minnesota-Twin Cities	003969	4201	3	numeric	61842	61842	91038
+public	204796	Ohio State University-Main Campus	003090	4201	3	numeric	54594	54594	137653
+public	240444	University of Wisconsin-Madison	003895	4201	3	numeric	65753	65753	193199

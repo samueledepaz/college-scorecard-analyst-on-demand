@@ -7,6 +7,8 @@ Read data/README.md and plan.md. Translate the English question into an institut
 
 From the project root use Python 3.11+ and tools/analyst.py. On a fresh checkout, extract the single original CSV from the tracked ZIP into data/raw (see data/README.md). Never sort or save the original in Excel.
 
+Before coding a categorical filter, inspect the release's literal sector and suppression tokens and confirm their meaning in the pinned documentation.
+
 - Verify metadata and integrity with `python tools/analyst.py check`.
 - For a campus-field lookup run `python tools/analyst.py lookup 130794 4506 3`, substituting confirmed codes. Report the source row and availability state.
 - For coverage run `python tools/analyst.py coverage`. Report counts against the entire requested group.

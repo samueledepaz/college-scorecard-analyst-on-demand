@@ -1,0 +1,251 @@
+{
+  "protocol": "plan.md",
+  "scripts": [
+    "tools/guided.py",
+    "tools/analyst.py compare"
+  ],
+  "source_metadata": "data/README.md",
+  "source_records": 223587,
+  "columns": 230,
+  "sequential_filter_counts": {
+    "selected_campuses": 4086,
+    "then_bachelor": 1113,
+    "then_target_fields": 24,
+    "then_reporting": 22
+  },
+  "missingness": {
+    "Ivy/4506": {
+      "numeric": 8,
+      "zero": 0,
+      "suppressed": 0,
+      "missing": 0,
+      "absent": 0
+    },
+    "Ivy/4201": {
+      "numeric": 3,
+      "zero": 0,
+      "suppressed": 2,
+      "missing": 0,
+      "absent": 3
+    },
+    "public/4506": {
+      "numeric": 6,
+      "zero": 0,
+      "suppressed": 0,
+      "missing": 0,
+      "absent": 0
+    },
+    "public/4201": {
+      "numeric": 5,
+      "zero": 0,
+      "suppressed": 0,
+      "missing": 0,
+      "absent": 1
+    }
+  },
+  "source": "Most-Recent-Cohorts-Field-of-Study.csv",
+  "release": "2026-10-15",
+  "sha256": "2559922449453b6cc137c65d1a4e84c3202c89617b955b60c34ea6cefb89c6cc",
+  "other_UNITIDs_sharing_field_reporting_ID": {
+    "204796/4201": [
+      "204671",
+      "204680",
+      "204699",
+      "204705"
+    ]
+  },
+  "all_reporting": {
+    "4506": {
+      "Ivy": {
+        "included": [
+          "217156",
+          "190150",
+          "190415",
+          "182670",
+          "166027",
+          "186131",
+          "215062",
+          "130794"
+        ],
+        "excluded": [],
+        "n": 8,
+        "median": 152186.5
+      },
+      "public": {
+        "included": [
+          "145637",
+          "163286",
+          "170976",
+          "174066",
+          "204796",
+          "240444"
+        ],
+        "excluded": [],
+        "n": 6,
+        "median": 90531.5
+      },
+      "gap": 61655.0
+    },
+    "4201": {
+      "Ivy": {
+        "included": [
+          "190415",
+          "182670",
+          "215062"
+        ],
+        "excluded": [
+          "217156",
+          "190150",
+          "166027",
+          "186131",
+          "130794"
+        ],
+        "n": 3,
+        "median": 85353
+      },
+      "public": {
+        "included": [
+          "145637",
+          "163286",
+          "174066",
+          "204796",
+          "240444"
+        ],
+        "excluded": [
+          "170976"
+        ],
+        "n": 5,
+        "median": 61842
+      },
+      "gap": 23511
+    },
+    "headline": 38144.0
+  },
+  "both_subjects": {
+    "4506": {
+      "Ivy": {
+        "included": [
+          "190415",
+          "182670",
+          "215062"
+        ],
+        "excluded": [
+          "217156",
+          "190150",
+          "166027",
+          "186131",
+          "130794"
+        ],
+        "n": 3,
+        "median": 159654
+      },
+      "public": {
+        "included": [
+          "145637",
+          "163286",
+          "174066",
+          "204796",
+          "240444"
+        ],
+        "excluded": [
+          "170976"
+        ],
+        "n": 5,
+        "median": 88564
+      },
+      "gap": 71090
+    },
+    "4201": {
+      "Ivy": {
+        "included": [
+          "190415",
+          "182670",
+          "215062"
+        ],
+        "excluded": [
+          "217156",
+          "190150",
+          "166027",
+          "186131",
+          "130794"
+        ],
+        "n": 3,
+        "median": 85353
+      },
+      "public": {
+        "included": [
+          "145637",
+          "163286",
+          "174066",
+          "204796",
+          "240444"
+        ],
+        "excluded": [
+          "170976"
+        ],
+        "n": 5,
+        "median": 61842
+      },
+      "gap": 23511
+    },
+    "headline": 47579
+  },
+  "status_by_campus": {
+    "130794": {
+      "4506": "numeric",
+      "4201": "absent"
+    },
+    "145637": {
+      "4506": "numeric",
+      "4201": "numeric"
+    },
+    "163286": {
+      "4506": "numeric",
+      "4201": "numeric"
+    },
+    "166027": {
+      "4506": "numeric",
+      "4201": "suppressed"
+    },
+    "170976": {
+      "4506": "numeric",
+      "4201": "absent"
+    },
+    "174066": {
+      "4506": "numeric",
+      "4201": "numeric"
+    },
+    "182670": {
+      "4506": "numeric",
+      "4201": "numeric"
+    },
+    "186131": {
+      "4506": "numeric",
+      "4201": "absent"
+    },
+    "190150": {
+      "4506": "numeric",
+      "4201": "absent"
+    },
+    "190415": {
+      "4506": "numeric",
+      "4201": "numeric"
+    },
+    "204796": {
+      "4506": "numeric",
+      "4201": "numeric"
+    },
+    "215062": {
+      "4506": "numeric",
+      "4201": "numeric"
+    },
+    "217156": {
+      "4506": "numeric",
+      "4201": "suppressed"
+    },
+    "240444": {
+      "4506": "numeric",
+      "4201": "numeric"
+    }
+  }
+}

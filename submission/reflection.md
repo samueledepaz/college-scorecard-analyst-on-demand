@@ -1,0 +1,11 @@
+# Reflection · draft for student review
+
+I wanted to understand where AI could save me time on routine work and where my own judgment still mattered. This project gave me a concrete example. Reading a large government file by hand would take a long time. The question I cared about was whether the earnings comparison between two groups of colleges changed with the subject. I could put my time into deciding which campuses to compare, what “earnings” meant, and what evidence would make me trust the answer.
+
+Codex turned those decisions into local Python tools. The guided run stopped for source checks before it calculated a gap, and a separate run approached the same question from the original release. My independent Excel result was 38144. Entering a formula based on four columns of published school earnings gave me a way to check both the medians and the direction of subtraction. The source checks had different origins: the run log records the Yale and Ohio State checks as ChatGPT-assisted. I want that distinction to stay visible when someone reads the project. [Human evidence](../verification/human-evidence.txt) · [Run log](../results/autonomous/session.md)
+
+What stayed with me was how easily a reasonable-looking answer can hide an important choice. All fourteen campuses had an Economics figure, but only eight had a Psychology figure. Comparing the same eight campuses raised the headline from $38,144 to $47,579. Both answers follow the rules. They describe different sets of schools. That is a more useful insight for me than knowing that two scripts produced the same number. [Analysis](analysis.md)
+
+I learned that I can personalize an AI tool by specifying when it should ask me a question, what it should preserve, and which checks it must pass. Next time I would inspect the actual source codes before writing filters and test suppression and subtraction with deliberately wrong examples. I would also ask which students are missing from the measure before using it to inform a real decision. That is where I want to spend the time automation saves. [Error analysis](../mistakes.md)
+
+No syllabus attachment was available in the project or this conversation. This draft uses the requested what, how, why, learning and next-verification points.

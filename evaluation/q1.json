@@ -1,0 +1,42 @@
+{
+  "id": "q1",
+  "prompt": "What median annual earnings does Yale publish for Economics bachelor's graduates five years after completion?",
+  "answer": "The October 15, 2026 College Scorecard publishes a median of $170,350 in annual earnings five years after a Yale Economics bachelor’s degree, in 2024 dollars. It covers federally aided graduates who were alive, working and out of school in the measurement year. The source pools 2016–17 and 2017–18 graduates. The published numeric value is in row 33,274 of the field-of-study CSV, column EARN_MDN_5YR, for UNITID 130794, CIP 4506 and credential 3.",
+  "command": "python tools/analyst.py lookup 130794 4506 3",
+  "setup": "Codex, GPT-6 session identity. A dedicated child context answered Q1 and Q3 together, with inherited project conversation and prior results visible. Each answer was written after executing its own command; this was not a blinded trial.",
+  "files": [
+    "questions.md",
+    ".agents/skills/scorecard-analyst/SKILL.md",
+    "plan.md",
+    "data/README.md",
+    "tools/analyst.py",
+    "data/raw/Most-Recent-Cohorts-Field-of-Study.csv"
+  ],
+  "exit_code": 0,
+  "tool_output": {
+    "source": "Most-Recent-Cohorts-Field-of-Study.csv",
+    "release": "2026-10-15",
+    "sha256": "2559922449453b6cc137c65d1a4e84c3202c89617b955b60c34ea6cefb89c6cc",
+    "other_UNITIDs_sharing_field_reporting_ID": {},
+    "unitid": "130794",
+    "cip": "4506",
+    "credential": "3",
+    "state": "numeric",
+    "record": [
+      33274,
+      {
+        "UNITID": "130794",
+        "OPEID6": "001426",
+        "INSTNM": "Yale University",
+        "CONTROL": "Private, nonprofit",
+        "CIPCODE": "4506",
+        "CIPDESC": "Economics.",
+        "CREDLEV": "3",
+        "CREDDESC": "Bachelor's Degree",
+        "EARN_MDN_5YR": "170350"
+      },
+      "numeric",
+      170350
+    ]
+  }
+}

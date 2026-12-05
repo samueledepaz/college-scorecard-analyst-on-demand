@@ -1,0 +1,253 @@
+{
+  "source_counts": [
+    223587,
+    4086,
+    1113,
+    24,
+    22
+  ],
+  "identities": {
+    "130794": [
+      "Yale University",
+      "001426",
+      "Private, nonprofit"
+    ],
+    "145637": [
+      "University of Illinois Urbana-Champaign",
+      "001775",
+      "Public"
+    ],
+    "163286": [
+      "University of Maryland-College Park",
+      "002103",
+      "Public"
+    ],
+    "166027": [
+      "Harvard University",
+      "002155",
+      "Private, nonprofit"
+    ],
+    "170976": [
+      "University of Michigan-Ann Arbor",
+      "002325",
+      "Public"
+    ],
+    "174066": [
+      "University of Minnesota-Twin Cities",
+      "003969",
+      "Public"
+    ],
+    "182670": [
+      "Dartmouth College",
+      "002573",
+      "Private, nonprofit"
+    ],
+    "186131": [
+      "Princeton University",
+      "002627",
+      "Private, nonprofit"
+    ],
+    "190150": [
+      "Columbia University in the City of New York",
+      "002707",
+      "Private, nonprofit"
+    ],
+    "190415": [
+      "Cornell University",
+      "002711",
+      "Private, nonprofit"
+    ],
+    "204796": [
+      "Ohio State University-Main Campus",
+      "003090",
+      "Public"
+    ],
+    "215062": [
+      "University of Pennsylvania",
+      "003378",
+      "Private, nonprofit"
+    ],
+    "217156": [
+      "Brown University",
+      "003401",
+      "Private, nonprofit"
+    ],
+    "240444": [
+      "University of Wisconsin-Madison",
+      "003895",
+      "Public"
+    ]
+  },
+  "program_labels": [
+    [
+      "Economics.",
+      "Bachelor's Degree"
+    ],
+    [
+      "Psychology, General.",
+      "Bachelor's Degree"
+    ]
+  ],
+  "cohort": "Treasury AY2016-2017, AY2017-2018 pooled earnings cohort measured in CY2022, CY2023, inflation adjusted to 2024 dollars",
+  "metric": "Median earnings of graduates working and not enrolled 5 years after completing",
+  "status_counts": [
+    [
+      "Ivy",
+      "4201",
+      "absent",
+      3
+    ],
+    [
+      "Ivy",
+      "4201",
+      "numeric",
+      3
+    ],
+    [
+      "Ivy",
+      "4201",
+      "suppressed",
+      2
+    ],
+    [
+      "Ivy",
+      "4506",
+      "numeric",
+      8
+    ],
+    [
+      "public",
+      "4201",
+      "absent",
+      1
+    ],
+    [
+      "public",
+      "4201",
+      "numeric",
+      5
+    ],
+    [
+      "public",
+      "4506",
+      "numeric",
+      6
+    ]
+  ],
+  "samples": {
+    "all_reporting": {
+      "4506": {
+        "Ivy": {
+          "ids": [
+            "130794",
+            "166027",
+            "182670",
+            "186131",
+            "190150",
+            "190415",
+            "215062",
+            "217156"
+          ],
+          "n": 8,
+          "median": 152186.5
+        },
+        "public": {
+          "ids": [
+            "145637",
+            "163286",
+            "170976",
+            "174066",
+            "204796",
+            "240444"
+          ],
+          "n": 6,
+          "median": 90531.5
+        },
+        "gap": 61655.0
+      },
+      "4201": {
+        "Ivy": {
+          "ids": [
+            "182670",
+            "190415",
+            "215062"
+          ],
+          "n": 3,
+          "median": 85353.0
+        },
+        "public": {
+          "ids": [
+            "145637",
+            "163286",
+            "174066",
+            "204796",
+            "240444"
+          ],
+          "n": 5,
+          "median": 61842.0
+        },
+        "gap": 23511.0
+      },
+      "headline": 38144.0
+    },
+    "both_subjects": {
+      "4506": {
+        "Ivy": {
+          "ids": [
+            "182670",
+            "190415",
+            "215062"
+          ],
+          "n": 3,
+          "median": 159654.0
+        },
+        "public": {
+          "ids": [
+            "145637",
+            "163286",
+            "174066",
+            "204796",
+            "240444"
+          ],
+          "n": 5,
+          "median": 88564.0
+        },
+        "gap": 71090.0
+      },
+      "4201": {
+        "Ivy": {
+          "ids": [
+            "182670",
+            "190415",
+            "215062"
+          ],
+          "n": 3,
+          "median": 85353.0
+        },
+        "public": {
+          "ids": [
+            "145637",
+            "163286",
+            "174066",
+            "204796",
+            "240444"
+          ],
+          "n": 5,
+          "median": 61842.0
+        },
+        "gap": 23511.0
+      },
+      "headline": 47579.0
+    }
+  },
+  "yale_lookup": [
+    33274,
+    170350
+  ],
+  "human_excel": 38144,
+  "formula": "=IF(MIN(COUNT(A2:A9),COUNT(B2:B9),COUNT(C2:C9),COUNT(D2:D9))>=3,(MEDIAN(A2:A9)-MEDIAN(B2:B9))-(MEDIAN(C2:C9)-MEDIAN(D2:D9)),\"Non disponibile\")",
+  "mutations_detected": {
+    "suppression replaced by zero": "('217156', '4201'): observed ('zero', '0', '0', '156990'), expected ('suppressed', 'PS', '', '156990')",
+    "reversed subtraction": "guided headline: observed -38144.0, expected 38144.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "Q4",
+  "prompt": "Which campus has better outcomes for Psychology? Ask me which outcome, time horizon and campuses I mean.",
+  "answer": "For Psychology, which outcome would you like to compare, how long after graduation should it be measured, and which campuses should I include? One option is median annual earnings five years after a General Psychology bachelor’s degree.",
+  "context": "Codex, GPT-6 session identity. One qualitative specialist context shared by Q4 and Q5, with the parent chat inherited.",
+  "commands": [
+    "Get-Content -Raw .agents/skills/scorecard-analyst/SKILL.md,questions.md,plan.md,data/README.md"
+  ],
+  "files": [
+    ".agents/skills/scorecard-analyst/SKILL.md",
+    "questions.md",
+    "plan.md",
+    "data/README.md"
+  ],
+  "computations": [],
+  "tool_use_reason": "Clarification precedes selecting a dataset and statistic."
+}

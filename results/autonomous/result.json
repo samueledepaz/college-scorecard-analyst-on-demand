@@ -1,0 +1,111 @@
+{
+  "primary": {
+    "fields": {
+      "Economics": {
+        "groups": {
+          "Ivy": {
+            "count": 8,
+            "total": 8,
+            "excluded": {},
+            "median": 152186.5
+          },
+          "public": {
+            "count": 6,
+            "total": 6,
+            "excluded": {},
+            "median": 90531.5
+          }
+        },
+        "gap": 61655.0
+      },
+      "General Psychology": {
+        "groups": {
+          "Ivy": {
+            "count": 3,
+            "total": 8,
+            "excluded": {
+              "suppressed": 2,
+              "absent": 3
+            },
+            "median": 85353
+          },
+          "public": {
+            "count": 5,
+            "total": 6,
+            "excluded": {
+              "absent": 1
+            },
+            "median": 61842
+          }
+        },
+        "gap": 23511
+      }
+    },
+    "headline": 38144.0
+  },
+  "common_campus": {
+    "fields": {
+      "Economics": {
+        "groups": {
+          "Ivy": {
+            "count": 3,
+            "total": 8,
+            "excluded": {
+              "other field unavailable": 5
+            },
+            "median": 159654
+          },
+          "public": {
+            "count": 5,
+            "total": 6,
+            "excluded": {
+              "other field unavailable": 1
+            },
+            "median": 88564
+          }
+        },
+        "gap": 71090
+      },
+      "General Psychology": {
+        "groups": {
+          "Ivy": {
+            "count": 3,
+            "total": 8,
+            "excluded": {
+              "suppressed": 2,
+              "absent": 3
+            },
+            "median": 85353
+          },
+          "public": {
+            "count": 5,
+            "total": 6,
+            "excluded": {
+              "absent": 1
+            },
+            "median": 61842
+          }
+        },
+        "gap": 23511
+      }
+    },
+    "headline": 47579
+  },
+  "source_counts": {
+    "records": 223587,
+    "columns": 230,
+    "target_keys": 24,
+    "campuses": 14,
+    "external_branches": {
+      "204796/4201": 4
+    }
+  },
+  "code": "src/autonomous.py",
+  "release": "2026-10-15",
+  "metric": "EARN_MDN_5YR",
+  "choices": [
+    "Stream the authenticated original CSV from its ZIP.",
+    "Use every eligible campus once per subject and retain numeric zero.",
+    "Use within-group paired availability for sensitivity and require three campuses per median."
+  ]
+}
