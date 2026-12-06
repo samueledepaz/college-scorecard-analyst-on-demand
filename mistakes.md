@@ -1,5 +1,12 @@
 # Error analysis
 
+## Verification at a glance
+
+- I recalculated the headline in Excel. My result of **$38,144** matched the analysis. [Excel workbook, cell L2](verification/manual-checked.xlsx) · [My recorded result](verification/human-evidence.txt)
+- The SQLite audit checked all **28 campus–subject entries** against the original release. The guided and autonomous runs agreed on the group medians, gaps and common-campus comparison. [Audit code](tools/audit.py) · [Audit results](verification/sql-audit.json) · [Run comparison](verification/autonomous-vs-guided.md)
+- The agent passed **five selected trials**. Prior results were visible, so the grades describe how it handled those five examples. [Trial answers and grades](evaluation/grades.md)
+- The checker caught **both deliberate errors**. It detected a suppressed value changed to zero and a reversed subtraction that changed the headline to −$38,144. [Recorded mismatches](verification/sql-audit.json)
+
 ## Issues encountered during the project
 
 | What went wrong | How it was found | What changed | What the rerun showed |
