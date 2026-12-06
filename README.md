@@ -1,5 +1,14 @@
 # Idea 5 · College Scorecard analyst on demand
 
+## Start here
+
+- **Agent code and instructions** · [Python analyst](tools/analyst.py) · [Agent instructions](AGENTS.md) · [Project skill](.agents/skills/scorecard-analyst/SKILL.md)
+- [Error analysis (mistakes.md)](mistakes.md)
+- [One-page reflection](submission/reflection.md)
+- [Analysis report](submission/analysis.md)
+
+## Project overview
+
 Ask Codex an English question about published program earnings for prospective US undergraduates. Codex selects the filters, runs local Python and explains the result with a source row or asks for clarification. The project requires no separate application, API credentials or paid inference calls.
 
 **Finding.** Across eight Ivy and six selected public campuses, the observed Ivy-minus-public gap was $38,144 larger in Economics than in General Psychology. Restricting both subjects to the same reporting campuses gave $47,579. [Submission analysis](submission/analysis.md) · [One-page reflection](submission/reflection.md)

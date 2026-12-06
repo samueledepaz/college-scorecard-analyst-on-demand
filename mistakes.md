@@ -1,13 +1,20 @@
 # Error analysis
 
-| Actual incident | Diagnosis | Remedy and rerun evidence |
-|---|---|---|
-| The first guided source check stopped on `PS`. | Its parser expected the older suppression spelling. Treating PS as zero or excluding it silently would break the missingness audit. | The October 2026 technical guide confirmed PS. The parser accepts both spellings and still rejects unknown values. The rerun found 24 target records and the final grid retained the two suppressed cells. [Original command log](logs/commands.md) · [Source check](logs/source-check.json) · [Grid](results/guided/campus-field.tsv) |
-| The autonomous preflight stopped on the sector check. | The implementation assumed another sector encoding. This release uses the literal labels Public and Private, nonprofit. | The agent inspected the source labels, corrected the filter and reran check before compare. All 14 campus identities passed. [Original session](results/autonomous/session.md) · [Independent output](results/autonomous/result.json) |
-| First attempt to export the manual workbook called an unavailable arrayBuffer method. | The spreadsheet exporter supplies a save method. | The attempted export produced no workbook. The next attempt used save, then verified the nine rows, ten columns, numeric types and initially empty L2. The current workbook contains the subsequent Excel formula. [Workbook](verification/manual-checked.xlsx) |
+## Issues encountered during the project
 
-The two source-check failures share one cause: assuming a categorical encoding before inspecting this release. The specialist skill now requires checking literal suppression and sector tokens. The historical records retain the preflight failures. No failed preflight produced an earnings summary to restore. The two saved analyses needed no numeric correction. For future reruns the autonomous writer now requires a fresh output path and uses exclusive creation, as the guided writer already did. [Skill](.agents/skills/scorecard-analyst/SKILL.md) · [Run reconciliation](verification/autonomous-vs-guided.md)
+| What went wrong | How it was found | What changed | What the rerun showed |
+|---|---|---|---|
+| The guided parser recognized the older suppression label `PrivacySuppressed` and rejected `PS`. | The first source check stopped on `PS`. The October 2026 technical guide confirmed that the token means privacy suppression. | The parser accepts both spellings and keeps suppression distinct from zero. | The check passed with 24 matching records. The final grid retained both suppressed Ivy Psychology cells. [Command log](logs/commands.md) · [Parser](tools/analyst.py) · [Source check](logs/source-check.json) · [Grid](results/guided/campus-field.tsv) |
+| The autonomous run assumed the wrong encoding for campus sector. | Its first sector check stopped. Inspecting the Yale and Illinois source records showed the literal labels `Private, nonprofit` and `Public`. | The sector check was changed to match those labels. | All 14 campus identities passed. The completed run matched the guided counts, medians, gaps and headlines. [Session and diagnostic command](results/autonomous/session.md) · [Run comparison](verification/autonomous-vs-guided.md) |
+| The first Excel export called an unavailable `arrayBuffer()` method on the exporter. | The call failed before it wrote the workbook. | The next export used the exporter's `save()` method. | A read-back check confirmed nine rows, ten columns, numeric cell types, blank missing cells and an empty L2. The user later entered the formula. The audit read its saved result of 38,144. [Source TSV](verification/manual.tsv) · [Completed workbook](verification/manual-checked.xlsx) · [Audit of L2](verification/sql-audit.json) |
 
-## Deliberate checker fixtures
+Both source checks caught an assumption about how the release encoded a category. The [specialist instructions](.agents/skills/scorecard-analyst/SKILL.md) now require inspecting literal sector and suppression values before coding a filter. Both preflight checks stopped before producing earnings summaries.
 
-The SQLite audit altered temporary copies in memory. It replaced a real suppression token and its state/value with a reported zero, and supplied a headline with the subtraction reversed. The same row and headline comparators used for the genuine outputs rejected both mutations (2/2). Exact observed and expected values are recorded in the audit JSON. These fixtures did not alter student evidence or represent actual model-answer failures. [Audit implementation](tools/audit.py) · [Detection evidence](verification/sql-audit.json)
+## Errors introduced on purpose to test the checker
+
+The audit introduced each error in memory and ran the same comparison used on the genuine output. It caught **2 of 2** deliberate errors. [Test code](tools/audit.py) · [Recorded mismatches](verification/sql-audit.json)
+
+| Deliberate change | How the checker caught it |
+|---|---|
+| Replace a suppressed Psychology value with a reported zero. | At original CSV row 156990 (UNITID 217156, CIP 4201), the source contained `PS` and no numeric earnings. The checker rejected the substituted zero and its reporting status. |
+| Reverse the headline subtraction. | The altered headline was −$38,144. Subtracting the Psychology gap from the Economics gap in the independent audit gave +$38,144, so the signed comparison failed. |
